@@ -17,4 +17,4 @@ thành <br/>
 - Sau đó khoanh vùng văn bản cần dịch<br/>
 - Tiến hành dịch từng trang và bấm nút next ở trên cùng để chuyển trang tiếp theo.<br/>
 [Thảo luận trên discord](https://discord.gg/v4bb8q8VN)
-![review](2026-10-07_18_19_07-Settings.jpg)
+<img width="500" height="220" alt="image" src="https://github.com/user-attachments/assets/242cb194-bfe8-480b-90ec-4847c8833783" />
