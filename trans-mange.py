@@ -60,7 +60,7 @@ class MangaTranslatorApp:
         self._build_menu()
 
         # ---------------------------------------------------------
-        # THANH CÔNG CỤ (TOOLBAR) - GIỮ NGUYÊN CÁC CHỨC NĂNG CŨ
+        # THANH CÔNG CỤ (TOOLBAR)
         # ---------------------------------------------------------
         panel = tk.Frame(root)
         panel.pack(side=tk.TOP, fill=tk.X, padx=5, pady=5)
